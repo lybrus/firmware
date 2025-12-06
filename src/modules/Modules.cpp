@@ -109,6 +109,9 @@
 #include "modules/DropzoneModule.h"
 #endif
 
+// Rock-Paper-Scissors game module
+#include "modules/RockPaperScissorsModule.h"
+
 /**
  * Create module instances here.  If you are adding a new module, you must 'new' it here (or somewhere else)
  */
@@ -177,6 +180,9 @@ void setupModules()
 #if !MESHTASTIC_EXCLUDE_POWERSTRESS
     new PowerStressModule();
 #endif
+    // Rock-Paper-Scissors game module 🎮
+    rockPaperScissorsModule = new RockPaperScissorsModule();
+    
     // Example: Put your module here
     // new ReplyModule();
 #if (HAS_BUTTON || ARCH_PORTDUINO) && !MESHTASTIC_EXCLUDE_INPUTBROKER
